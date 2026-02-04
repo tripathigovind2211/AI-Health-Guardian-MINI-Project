@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Health Guardian",
+  "description": "An intelligent health assistant that analyzes symptoms, predicts potential health risks using Gemini 3 Pro reasoning, and provides data-driven wellness guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
